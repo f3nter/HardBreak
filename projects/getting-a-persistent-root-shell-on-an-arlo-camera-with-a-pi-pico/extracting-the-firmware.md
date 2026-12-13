@@ -792,9 +792,9 @@ Next, we need to run several commands to extract the root filesystem. This lets 
    1.
 
        <figure><img src="../../.gitbook/assets/image (105).png" alt=""><figcaption></figcaption></figure>
-4. Great! Now we extracted the entire root filesystem and can analyze all its files. For example, the `/etc/shadow` file:
+4. Great! Now we extracted the entire root filesystem and can analyze all its files. For example, the `/etc/passwd` file:
    1.
 
-       <figure><img src="../../.gitbook/assets/image (117).png" alt=""><figcaption></figcaption></figure>
+       <figure><img src="../../.gitbook/assets/image (124).png" alt=""><figcaption></figcaption></figure>
 
 Next, we can continue with [Analyzing Boot Sequence.](analyzing-boot-sequence.md)
