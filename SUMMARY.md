@@ -9,6 +9,13 @@
 * [Case Study (Led to a CVE Update)](introduction/case-study-led-to-a-cve-update/README.md)
   * [General Case Study](introduction/case-study-led-to-a-cve-update/general-case-study.md)
 
+## Projects
+
+* [Getting a Persistent Root Shell on an Arlo Camera with a Pi Pico](projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/README.md)
+  * [Extracting the Firmware](projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/extracting-the-firmware.md)
+  * [Analyzing Boot Sequence](projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/analyzing-boot-sequence.md)
+  * [Getting the root shell](projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/getting-the-root-shell.md)
+
 ## Hardware Hacking
 
 * [Introduction](hardware-hacking/introduction.md)

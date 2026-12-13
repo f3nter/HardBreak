@@ -61,7 +61,7 @@ brew install flashrom
 {% endtab %}
 
 {% tab title="Windows" %}
-#### Installation Steps
+**Installation Steps**
 
 1. **Download Flashrom**:
    * Visit the [Flashrom Releases page on GitHub](https://github.com/flashrom/flashrom/releases) and download the latest `.zip` file for Windows.
@@ -71,7 +71,7 @@ brew install flashrom
    * Open Command Prompt and navigate to the directory where you extracted Flashrom.
    * You may need to add the directory to your system's `PATH` environment variable for easier access.
 
-#### Example Commands
+**Example Commands**
 
 If you want to use it directly without adding it to your PATH, you can navigate to the directory where Flashrom is located. For example, if you extracted it to `C:\flashrom`, you would use:
 

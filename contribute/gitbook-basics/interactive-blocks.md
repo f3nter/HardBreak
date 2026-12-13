@@ -38,5 +38,4 @@ Expandable blocks are helpful in condensing what could otherwise be a lengthy pa
 
 ### Drawings
 
-<img src="broken-reference" alt="" class="gitbook-drawing">
-
+![](https://github.com/f3nter/HardBreak/blob/main/contribute/gitbook-basics/broken-reference)

@@ -48,7 +48,7 @@ If you found an active JTAG/SWD interface on a PCB it can be used to extract the
 1. Install **OpenOCD** to manage communication between your debugger and the target device.
 2. **GDB**: Install GNU Debugger for low-level device control.
 
-#### **Configure OpenOCD**
+**Configure OpenOCD**
 
 * OpenOCD needs to be configured with the appropriate settings for your device. You can use pre-existing configuration files or create your own. For example:
 *   Create a configuration file (`my_device.cfg`) that defines the target and interface:
@@ -83,7 +83,7 @@ Info : Listening on port 3333 for gdb connections
 
 We can see that we have two options to interact with OpenOCD: **telnet** and **gdb**
 
-**Telnet:**&#x20;
+**Telnet:**
 
 1. **Connect to OpenOCD via Telnet**:
 
@@ -139,7 +139,7 @@ arm-none-eabi-gdb
 {% endtab %}
 
 {% tab title="Jlink.exe" %}
-#### Commands to Dump Firmware Using J-Link Commander
+**Commands to Dump Firmware Using J-Link Commander**
 
 1.  **Start J-Link Commander**: Run the `JLinkExe` command to launch J-Link Commander.
 
@@ -197,7 +197,7 @@ arm-none-eabi-gdb
     * `0x08000000`: Start address of the firmware (for most STM32 devices, this is the start of flash memory).
     * `0x10000`: The size of the memory region to dump (in this case, 64KB).
 
-#### Full Example Session
+**Full Example Session**
 
 ```bash
 $ JLinkExe
