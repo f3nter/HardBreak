@@ -161,13 +161,7 @@ nav = [
     ] },
   ] },
   { "Contribute" = [
-    { "How to contribute" = "contribute/how-to-contribute.md" },
-    { "Gitbook - Basics" = [
-      { "Overview" = "contribute/gitbook-basics/index.md" },
-      { "Markdown" = "contribute/gitbook-basics/markdown.md" },
-      { "Images & media" = "contribute/gitbook-basics/images-and-media.md" },
-      { "Interactive blocks" = "contribute/gitbook-basics/interactive-blocks.md" },
-    ] },
+    { "How to contribute" = "contribute/how-to-contribute.md" }
   ] },
   { "About" = [
     { "Impressum – Legal Notice" = "about/impressum-legal-notice.md" },
