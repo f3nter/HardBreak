@@ -4,7 +4,7 @@ This is a free and collaborative wiki about hardware hacking!
 
 **🌐 Read the wiki: [hardbreak.wiki](https://www.hardbreak.wiki/)**
 
-[![HardBreak Wiki](https://www.hardbreak.wiki/assets/image-16.png)](https://www.hardbreak.wiki/)
+[<img src="https://www.hardbreak.wiki/assets/image-16.png" alt="HardBreak Wiki" width="310" height="291">](https://www.hardbreak.wiki/)
 
 The goal of [HardBreak](https://www.hardbreak.wiki/) is to collect knowledge about Hardware Hacking / IoT hacking in one place. There are many great blogs about Hardware Hacking, but it is a rather unpleasant experience to search through multiple blogs in different formats to find the information you need. HardBreak aims to organize all information in one accessible and easy-to-use platform.
 
