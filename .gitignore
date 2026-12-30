@@ -1,0 +1,6 @@
+site/
+.cache/
+.venv/
+serve.log
+serve.pid
+__pycache__/

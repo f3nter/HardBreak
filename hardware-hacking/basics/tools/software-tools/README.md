@@ -1,6 +1,0 @@
----
-icon: uncharted
----
-
-# Software Tools
-

@@ -1,6 +1,0 @@
----
-icon: ban
----
-
-# Closed device
-

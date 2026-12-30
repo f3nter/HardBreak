@@ -1,0 +1,251 @@
+[project]
+site_url = "https://www.hardbreak.wiki/"
+site_name = "HardBreak"
+site_description = "A free and collaborative wiki about hardware hacking."
+repo_url = "https://github.com/f3nter/HardBreak"
+repo_name = "f3nter/HardBreak"
+
+nav = [
+  { "HardBreak - Hardware Hacking Wiki" = "index.md" },
+  { "Introduction" = [
+    { "How to start" = "introduction/how-to-start.md" },
+    { "Methodology" = "introduction/quickstart.md" },
+    { "Case Study (Led to a CVE Update)" = [
+      { "Overview" = "introduction/case-study-led-to-a-cve-update/index.md" },
+      { "General Case Study" = "introduction/case-study-led-to-a-cve-update/general-case-study.md" },
+    ] },
+  ] },
+  { "Projects" = [
+    { "Getting a Persistent Root Shell on an Arlo Camera with a Pi Pico" = [
+      { "Overview" = "projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/index.md" },
+      { "Extracting the Firmware" = "projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/extracting-the-firmware.md" },
+      { "Analyzing Boot Sequence" = "projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/analyzing-boot-sequence.md" },
+      { "Getting the root shell" = "projects/getting-a-persistent-root-shell-on-an-arlo-camera-with-a-pi-pico/getting-the-root-shell.md" },
+    ] },
+  ] },
+  { "Hardware Hacking" = [
+    { "Introduction" = "hardware-hacking/introduction.md" },
+    { "Basics" = [
+      { "Overview" = "hardware-hacking/basics/index.md" },
+      { "Tools" = [
+        { "Overview" = "hardware-hacking/basics/tools/index.md" },
+        { "Hardware Tools" = [
+          { "Overview" = "hardware-hacking/basics/tools/hardware-tools/index.md" },
+          { "Essential Tools" = "hardware-hacking/basics/tools/hardware-tools/essential-tools.md" },
+          { "Soldering Tools" = "hardware-hacking/basics/tools/hardware-tools/soldering-tools.md" },
+          { "Logic Analyzer" = [
+            { "Overview" = "hardware-hacking/basics/tools/hardware-tools/logic-analyzer/index.md" },
+            { "Saleae Logic Analyzer" = "hardware-hacking/basics/tools/hardware-tools/logic-analyzer/saleae-logic-analyzer.md" },
+          ] },
+          { "Open-Source Tools" = [
+            { "Overview" = "hardware-hacking/basics/tools/hardware-tools/open-source-tools/index.md" },
+            { "Bus Pirate v3.6" = "hardware-hacking/basics/tools/hardware-tools/open-source-tools/bus-pirate.md" },
+            { "Bus Pirate 5" = "hardware-hacking/basics/tools/hardware-tools/open-source-tools/bus-pirate-5.md" },
+            { "GoodFET" = "hardware-hacking/basics/tools/hardware-tools/open-source-tools/goodfet.md" },
+          ] },
+          { "Multimeters & Oscilloscopes" = "hardware-hacking/basics/tools/hardware-tools/multimeters-and-oscilloscopes.md" },
+          { "JTAG and SWD Debuggers" = [
+            { "Overview" = "hardware-hacking/basics/tools/hardware-tools/jtag-and-swd-debuggers/index.md" },
+            { "Segger JLink" = "hardware-hacking/basics/tools/hardware-tools/jtag-and-swd-debuggers/segger-jlink.md" },
+            { "TI CC-Debugger" = "hardware-hacking/basics/tools/hardware-tools/jtag-and-swd-debuggers/ti-cc-debugger.md" },
+          ] },
+          { "UART-to-TTL adapter" = "hardware-hacking/basics/tools/hardware-tools/uart-to-ttl-adapter.md" },
+          { "Chip readers and programmers" = [
+            { "Overview" = "hardware-hacking/basics/tools/hardware-tools/chip-readers-and-programmers/index.md" },
+            { "Xgecu T56" = "hardware-hacking/basics/tools/hardware-tools/chip-readers-and-programmers/xgecu-t56.md" },
+          ] },
+        ] },
+        { "Software Tools" = [
+          { "Overview" = "hardware-hacking/basics/tools/software-tools/index.md" },
+          { "Binwalk" = "hardware-hacking/basics/tools/software-tools/binwalk.md" },
+          { "Firmwalker" = "hardware-hacking/basics/tools/software-tools/firmwalker.md" },
+          { "flashrom" = "hardware-hacking/basics/tools/software-tools/flashrom.md" },
+          { "Ghidra" = "hardware-hacking/basics/tools/software-tools/ghidra.md" },
+          { "OpenOCD" = "hardware-hacking/basics/tools/software-tools/openocd.md" },
+          { "Mitmrouter" = "hardware-hacking/basics/tools/software-tools/mitmrouter.md" },
+        ] },
+      ] },
+      { "Common Hardware Components" = "hardware-hacking/basics/common-hardware-components.md" },
+      { "Firmware Extraction Methods" = "hardware-hacking/basics/firmware-extraction-methods.md" },
+      { "Ethics" = "hardware-hacking/basics/ethics.md" },
+    ] },
+    { "Reconnaissance" = [
+      { "Overview" = "hardware-hacking/reconnaissance/index.md" },
+      { "Closed device" = [
+        { "Overview" = "hardware-hacking/reconnaissance/closed-device/index.md" },
+        { "OSINT (search the web)" = "hardware-hacking/reconnaissance/closed-device/osint-search-the-web.md" },
+        { "USB Ports / SD-card" = "hardware-hacking/reconnaissance/closed-device/usb-ports-sd-card.md" },
+      ] },
+      { "Opened device" = [
+        { "Overview" = "hardware-hacking/reconnaissance/opened-device/index.md" },
+        { "Board Analysis" = "hardware-hacking/reconnaissance/opened-device/board-analysis.md" },
+      ] },
+    ] },
+    { "Interface Interaction" = [
+      { "Overview" = "hardware-hacking/interface-interaction/index.md" },
+      { "UART" = [
+        { "Overview" = "hardware-hacking/interface-interaction/uart/index.md" },
+        { "Identify UART" = "hardware-hacking/interface-interaction/uart/uart-from-start-to-finish.md" },
+        { "Connect to UART" = "hardware-hacking/interface-interaction/uart/connect-to-uart.md" },
+        { "Extract Firmware using UART" = "hardware-hacking/interface-interaction/uart/extract-firmware-using-uart.md" },
+      ] },
+      { "I2C" = "hardware-hacking/interface-interaction/i2c.md" },
+      { "SPI" = [
+        { "Overview" = "hardware-hacking/interface-interaction/spi/index.md" },
+        { "Extract Firmware using SPI" = "hardware-hacking/interface-interaction/spi/extract-firmware-using-spi.md" },
+      ] },
+      { "JTAG/SWD" = [
+        { "Overview" = "hardware-hacking/interface-interaction/jtag-swd/index.md" },
+        { "JTAG" = [
+          { "Overview" = "hardware-hacking/interface-interaction/jtag-swd/jtag/index.md" },
+          { "Identify JTAG" = "hardware-hacking/interface-interaction/jtag-swd/jtag/identify-jtag.md" },
+        ] },
+        { "SWD" = "hardware-hacking/interface-interaction/jtag-swd/swd.md" },
+        { "Extract Firmware using JTAG/SWD" = "hardware-hacking/interface-interaction/jtag-swd/extract-firmware-using-jtag-swd.md" },
+      ] },
+      { "VE.Direct" = "hardware-hacking/interface-interaction/ve.direct.md" },
+    ] },
+    { "Bypassing Security" = [
+      { "Overview" = "hardware-hacking/bypassing-security/index.md" },
+      { "Voltage Glitching" = [
+        { "Overview" = "hardware-hacking/bypassing-security/voltage-glitching/index.md" },
+        { "Example: LPC1768" = "hardware-hacking/bypassing-security/voltage-glitching/example-lpc1768.md" },
+        { "Pico Glitcher" = "hardware-hacking/bypassing-security/voltage-glitching/pico-glitcher.md" },
+      ] },
+      { "Electromagnetic Fault Injection" = "hardware-hacking/bypassing-security/electromagnetic-fault-injection/index.md" },
+    ] },
+    { "Analyze Firmware" = "hardware-hacking/analyze-firmware.md" },
+  ] },
+  { "Network Analysis" = [
+    { "Introduction" = "network-analysis/introduction.md" },
+    { "Reconnaissance" = "network-analysis/reconnaissance.md" },
+    { "Protocols" = [
+      { "Overview" = "network-analysis/protocols/index.md" },
+      { "WIFI" = [
+        { "Overview" = "network-analysis/protocols/wifi/index.md" },
+        { "WEP" = "network-analysis/protocols/wifi/wep.md" },
+        { "Deauthentication Attacks" = "network-analysis/protocols/wifi/deauthentication-attacks.md" },
+      ] },
+      { "Application Layer" = [
+        { "Overview" = "network-analysis/protocols/application-layer/index.md" },
+        { "Proprietary Protocols" = [
+          { "Overview" = "network-analysis/protocols/application-layer/proprietary-protocols/index.md" },
+          { "Parrot Anafi Drone Reverse Engineering" = "network-analysis/protocols/application-layer/proprietary-protocols/parrot-anafi-drone-reverse-engineering.md" },
+        ] },
+        { "MQTT" = "network-analysis/protocols/application-layer/mqtt.md" },
+        { "CoAP" = "network-analysis/protocols/application-layer/coap.md" },
+        { "Web Sockets" = "network-analysis/protocols/application-layer/web-sockets.md" },
+      ] },
+    ] },
+  ] },
+  { "Radio Hacking" = [
+    { "Introduction" = "radio-hacking/introduction.md" },
+    { "Reconnaissance" = "radio-hacking/reconnaissance.md" },
+    { "Protocols" = [
+      { "Overview" = "radio-hacking/protocols/index.md" },
+      { "NFC" = "radio-hacking/protocols/nfc.md" },
+      { "RFID" = "radio-hacking/protocols/rfid.md" },
+    ] },
+    { "Tools" = [
+      { "Overview" = "radio-hacking/tools/index.md" },
+      { "RF Signal Analyzers" = [
+        { "Overview" = "radio-hacking/tools/rf-signal-analyzers/index.md" },
+        { "RTL-SDR" = "radio-hacking/tools/rf-signal-analyzers/rtl-sdr.md" },
+        { "HackRF" = "radio-hacking/tools/rf-signal-analyzers/hackrf.md" },
+      ] },
+      { "Flipper Zero" = [
+        { "Overview" = "radio-hacking/tools/flipper-zero/index.md" },
+        { "NFC" = "radio-hacking/tools/flipper-zero/nfc.md" },
+        { "Sub-GHz" = "radio-hacking/tools/flipper-zero/sub-ghz.md" },
+      ] },
+    ] },
+  ] },
+  { "Contribute" = [
+    { "How to contribute" = "contribute/how-to-contribute.md" },
+    { "Gitbook - Basics" = [
+      { "Overview" = "contribute/gitbook-basics/index.md" },
+      { "Markdown" = "contribute/gitbook-basics/markdown.md" },
+      { "Images & media" = "contribute/gitbook-basics/images-and-media.md" },
+      { "Interactive blocks" = "contribute/gitbook-basics/interactive-blocks.md" },
+    ] },
+  ] },
+  { "About" = [
+    { "Impressum – Legal Notice" = "about/impressum-legal-notice.md" },
+    { "Privacy Policy" = "about/privacy-policy.md" },
+    { "Datenschutzerklärung" = "about/datenschutzerklarung.md" },
+    { "License" = "about/license.md" },
+  ] },
+]
+
+extra_css = ["stylesheets/extra.css"]
+
+[project.theme]
+language = "en"
+logo = "assets/image-16.png"
+favicon = "assets/image-16.png"
+features = [
+  "content.code.annotate",
+  "content.code.copy",
+  "content.code.select",
+  "content.footnote.tooltips",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.expand",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.instant.prefetch",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+  "toc.follow",
+]
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.arithmatex.generic = true
+pymdownx.betterem = {}
+pymdownx.caret = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.magiclink = {}
+pymdownx.mark = {}
+pymdownx.smartsymbols = {}
+pymdownx.superfences.custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true
+pymdownx.tilde = {}

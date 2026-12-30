@@ -1,0 +1,115 @@
+/* HardBreak custom styles for Zensical */
+
+/* GitBook figures/images: center image and caption */
+.md-typeset figure {
+	display: block;
+	margin: 1.5rem auto;
+	max-width: 100%;
+	text-align: center;
+}
+
+.md-typeset figure img {
+	display: block;
+	margin: 0 auto;
+	max-width: 100%;
+	height: auto;
+	border-radius: 0.35rem;
+}
+
+.md-typeset img {
+	max-width: 100%;
+	height: auto;
+}
+
+.md-typeset figcaption {
+	margin-top: 0.5rem;
+	color: var(--md-default-fg-color--light);
+	font-size: 0.72rem;
+	line-height: 1.45;
+	text-align: center;
+}
+
+.md-typeset figcaption p {
+	margin: 0;
+	text-align: center;
+}
+
+.md-typeset mark {
+	padding: 0.05em 0.25em;
+	border-radius: 0.2em;
+	background-color: color-mix(in srgb, var(--md-primary-fg-color) 22%, transparent);
+	color: inherit;
+}
+
+/* Homepage link cards (converted from the GitBook card table) */
+.md-typeset .hb-card-grid {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr));
+	gap: 0.9rem;
+	margin: 1.25rem 0 1.75rem;
+}
+
+.md-typeset a.hb-card {
+	display: flex;
+	flex-direction: column;
+	gap: 0.3rem;
+	padding: 1rem 1.1rem;
+	border: 1px solid var(--md-default-fg-color--lightest);
+	border-radius: 0.65rem;
+	background: var(--md-code-bg-color);
+	color: var(--md-default-fg-color);
+	text-decoration: none;
+	transition:
+		border-color 120ms ease,
+		transform 120ms ease;
+}
+
+.md-typeset a.hb-card:hover {
+	border-color: var(--md-accent-fg-color);
+	transform: translateY(-1px);
+}
+
+.md-typeset .hb-card-title {
+	font-weight: 600;
+	color: var(--md-accent-fg-color);
+}
+
+.md-typeset .hb-card-desc {
+	font-size: 0.72rem;
+	color: var(--md-default-fg-color--light);
+}
+
+/* Fallback used for the GitBook custom-block hint inside a list */
+.md-typeset .hb-hint {
+	margin: 0.8rem 0;
+	padding: 0.6rem 0.9rem;
+	border-left: 4px solid var(--md-primary-fg-color);
+	border-radius: 0.25rem;
+	background: color-mix(in srgb, var(--md-primary-fg-color) 10%, transparent);
+}
+
+.md-typeset .hb-hint p {
+	margin: 0;
+}
+
+.md-typeset .hb-hint-warning {
+	border-left-color: #d97706;
+	background: color-mix(in srgb, #d97706 12%, transparent);
+}
+
+/* Downloadable files from {% file %} blocks */
+.md-typeset a.hb-file {
+	display: inline-flex;
+	align-items: center;
+	gap: 0.45rem;
+	margin: 0.5rem 0;
+	padding: 0.5rem 0.9rem;
+	border: 1px solid var(--md-default-fg-color--lightest);
+	border-radius: 0.5rem;
+	background: var(--md-code-bg-color);
+	text-decoration: none;
+}
+
+.md-typeset a.hb-file:hover {
+	border-color: var(--md-accent-fg-color);
+}
